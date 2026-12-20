@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="SafeGuard AntiFish Defense" width="100%">
+<img src="docs/banner.svg?v=2" alt="SafeGuard AntiFish Defense" width="100%">
 
 <br>
 
@@ -28,7 +28,7 @@
 
 <br>
 
-<img src="docs/stats.svg" alt="13 модулей защиты · 5 уровней риска · 3 языка · анализ на устройстве" width="100%">
+<img src="docs/stats.svg?v=2" alt="13 модулей защиты · 5 уровней риска · 3 языка · анализ на устройстве" width="100%">
 
 </div>
 
