@@ -1,180 +1,258 @@
 <div align="center">
 
-### Защита от фишинга, интернет-мошенничества и цифровых угроз
+<img src="docs/banner.svg" alt="SafeGuard AntiFish Defense" width="100%">
 
-![Version](https://img.shields.io/badge/version-1.0.0-00C853?style=for-the-badge)
-![Android](https://img.shields.io/badge/Android-Security-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+<br>
 
-[📱**Скачать приложение**](https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases/download/AntiFishing/SafeGuard-AntiFish-Defense-1.0.0.apk) 
+[![Version](https://img.shields.io/badge/version-1.0.0-00C853?style=for-the-badge)](https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#-установка)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](#)
+[![Privacy by Design](https://img.shields.io/badge/Privacy-by%20Design-00B8D4?style=for-the-badge&logo=letsencrypt&logoColor=white)](#-конфиденциальность)
+[![Made in Kazakhstan](https://img.shields.io/badge/Made%20in-Kazakhstan-00AFCA?style=for-the-badge)](#-разработчик)
 
+### Получил ссылку → проверь → оцени риск → только потом открывай.
 
-## 🎬 Руководство для пользователя
+<a href="https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases/download/AntiFishing/SafeGuard-AntiFish-Defense-1.0.0.apk">
+  <img src="https://img.shields.io/badge/⬇_Скачать_APK-1.0.0-00E676?style=for-the-badge&labelColor=0a3b24" height="48" alt="Скачать APK">
+</a>
+&nbsp;
+<a href="https://www.youtube.com/watch?v=0CO3lauBwM4">
+  <img src="https://img.shields.io/badge/▶_Видео--руководство-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="48" alt="Видео-руководство">
+</a>
 
-[▶ Смотреть видео](https://www.youtube.com/watch?v=0CO3lauBwM4)
+<sub>
+
+[Возможности](#-возможности) · [Как это работает](#-как-это-работает) · [Установка](#-установка) · [Конфиденциальность](#-конфиденциальность) · [FAQ](#-faq) · [Контакты](#-разработчик)
+
+</sub>
 
 </div>
 
+---
 
-## 🛡️ Что такое SafeGuard?
+## 🛡️ О проекте
 
-Android-приложение для дополнительной защиты от интернет-мошенничества, фишинга, опасных ссылок, подозрительных QR-кодов, вредоносных приложений и сетевых угроз.
+**SafeGuard AntiFish Defense** — Android-приложение, которое добавляет к телефону ещё один уровень защиты: от **фишинга**, **мошеннических ссылок**, **подозрительных QR-кодов**, **вредоносных APK** и **сетевых угроз**.
 
-<p align="center">
+Основной анализ выполняется **прямо на устройстве**. Всё, что получено из мессенджера, SMS или соцсети, проверяется до того, как вы откроете ссылку или установите приложение.
 
-<img src="home.png" width="220" alt="Главная">
-<img src="home-2.png" width="220"
-</a>
-
-</p>
-
-> **Получил ссылку → проверь → оцени риск → только потом открывай.**
-
-## ⚡ Основные возможности
-
-| Модуль | Что делает |
-|---|---|
-| 🔗 **Проверка ссылок** | Анализирует URL и выявляет признаки фишинга, мошенничества и подмены домена |
-| 📷 **QR Scanner** | Проверяет содержимое QR-кода до открытия ссылки |
-| 📞 **Проверка номеров** | Помогает предупреждать о подозрительных телефонных номерах |
-| 📦 **APK Scanner** | Анализирует APK перед установкой |
-| 🌐 **Secure Browser** | Проверяет ссылки до загрузки и открывает их во встроенном защищённом браузере |
-| 🛡️ **Local VPN** | Дополнительный уровень сетевой фильтрации и защиты |
-| 👁️ **Privacy Shield** | Помогает блокировать известные рекламные и tracking-домены |
-| 🧠 **Heuristic Engine** | Ищет совокупность подозрительных признаков |
-| 🧬 **YARA Scanner** | Использует YARA-правила при анализе доступных объектов |
-| 🗃️ **IOC Database** | Проверяет индикаторы компрометации |
-| 🎭 **Deepfake Scanner** | Локально анализирует поддерживаемые фото, видео и аудио на признаки AI-манипуляции |
-| 🚫 **Network Quarantine** | Может ограничивать сетевой доступ приложения через механизм SafeGuard |
-| 📊 **Security Journal** | Показывает события безопасности и обнаруженные угрозы |
-
-## 🔗 Как проверяются ссылки?
-
-```text
-Полученная ссылка
-       ↓
-URL Normalization
-       ↓
-IOC / Threat Database
-       ↓
-Homograph / Punycode
-       ↓
-Heuristic Analysis
-       ↓
-Risk Engine
-       ↓
-ALLOW / WARN / BLOCK
-```
-
-SafeGuard анализирует структуру URL, домены и поддомены, Unicode/Punycode, смешение алфавитов, homograph-атаки, перенаправления, IOC и другие доступные признаки риска.
-
-## 🌐 SafeGuard Secure Browser
-
-```text
-Messenger / Social Network / SMS
-              ↓
-          Web Link
-              ↓
-        SafeGuard
-              ↓
-      Security Gate
-              ↓
-       Risk Engine
-              ↓
-     Secure Browser
-              ↓
-          Website
-```
-
-Встроенный браузер добавляет проверку URL перед навигацией, повторный анализ перенаправлений, контроль опасных URI-схем, mixed content, cookies, известных trackers, загрузок, разрешений сайтов и TLS-ошибок.
-
-> SafeGuard не обходит механизмы безопасности Android и не перехватывает ссылки скрытно.
-
-## 📦 Проверка APK
-
-```text
-APK → SHA-256 → Manifest → Permissions → Certificate
-    → IOC → YARA → Heuristics → Risk Engine → Security Report
-```
-
-SafeGuard помогает оценить потенциальный риск APK перед установкой. Финальное решение об установке принимает пользователь через стандартные механизмы Android.
-
-## 🎭 Deepfake Scanner
-
-Локальный модуль анализирует поддерживаемые **фото, видео и аудио** на признаки возможной AI-манипуляции.
-
-```text
-MEDIA → Preprocessing → Local Model → Artifact Analysis
-      → Risk Evaluation → Result
-```
-
-Результат является оценкой риска, а не абсолютным доказательством подделки.
-
-## 🛡️ Local VPN + Privacy Shield
-
-```text
-Android Apps
-     ↓
-SafeGuard Local VPN
-     ↓
-DNS / Domain / IP Analysis
-     ↓
-Threat Database
-     ↓
-Privacy Shield
-     ↓
-Policy Engine
-     ↓
-ALLOW / BLOCK
-```
-
-Privacy Shield помогает уменьшить количество известных рекламных, аналитических и tracking-запросов. SafeGuard показывает реальные события защиты и не должен использовать искусственные счётчики.
-
-## 🧠 Risk Engine
-
-```text
-IOC + YARA + URL + Package + Network + Heuristics
-                       ↓
-               Threat Correlation
-                       ↓
-                  Risk Engine
-                       ↓
-      SAFE / LOW / MEDIUM / HIGH / CRITICAL
-```
-
-Один слабый сигнал сам по себе не должен автоматически означать наличие вредоносного ПО.
-
-## 🔐 Конфиденциальность
-
-SafeGuard создаётся по принципу **Privacy by Design**. Основные защитные функции по возможности выполняются непосредственно на устройстве.
-
-Анализ безопасности не предназначен для сохранения паролей, PIN-кодов, CVV, OTP/SMS-кодов, приватных сообщений или содержимого форм авторизации. Функции обновления и онлайн-проверки репутации, если включены, могут использовать необходимые сетевые запросы.
-
-
-## 🌍 Языки
-
-• **Қазақша** 
-• **Русский** 
-• **English**
-
------
-
-## ⚠️ Важно
-
-SafeGuard является дополнительным уровнем защиты. Ни одно защитное решение не может гарантировать обнаружение **100% существующих и будущих угроз**.
-
-## 👨‍💻 Разработчик
-
-**Куанышгали Ишимбаев**  
-📧 kuanishgalii@gmail.com
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="home.png" width="240" alt="Главный экран"><br><sub><b>Главный экран</b></sub></td>
+    <td width="40"></td>
+    <td align="center"><img src="home-2.png" width="240" alt="Модули защиты"><br><sub><b>Модули защиты</b></sub></td>
+  </tr>
+</table>
+</div>
 
 ---
 
+## ⚡ Возможности
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌐 Веб и ссылки
+- 🔗 **Проверка ссылок**: фишинг, подмена домена, мошеннические признаки
+- 📷 **QR Scanner**: проверка содержимого до открытия
+- 🌐 **Secure Browser**: защищённый браузер с проверкой перед загрузкой страницы
+
+#### 📱 Устройство
+- 📦 **APK Scanner**: анализ приложения до установки
+- 📞 **Проверка номеров**: предупреждения о подозрительных звонках
+- 🎭 **Deepfake Scanner**: локальный анализ фото, видео и аудио
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛰️ Сеть и приватность
+- 🛡️ **Local VPN**: сетевая фильтрация на устройстве
+- 👁️ **Privacy Shield**: блокировка рекламных и tracking-доменов
+- 🚫 **Network Quarantine**: ограничение сети для отдельных приложений
+
+#### 🧠 Аналитика угроз
+- 🧠 **Heuristic Engine**: поиск совокупности признаков
+- 🧬 **YARA Scanner**: анализ по YARA-правилам
+- 🗃️ **IOC Database**: индикаторы компрометации
+- 📊 **Security Journal**: журнал событий безопасности
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔍 Как это работает
+
+### 🔗 Проверка ссылки
+
+```mermaid
+flowchart LR
+    A[📩 Ссылка] --> B[Нормализация URL]
+    B --> C[IOC / Threat DB]
+    C --> D[Homograph / Punycode]
+    D --> E[Эвристика]
+    E --> F{Risk Engine}
+    F -->|безопасно| G[✅ ALLOW]
+    F -->|сомнительно| H[⚠️ WARN]
+    F -->|опасно| I[⛔ BLOCK]
+```
+
+Анализируются структура URL, домены и поддомены, Unicode/Punycode, смешение алфавитов, homograph-атаки, перенаправления и индикаторы компрометации.
+
+### 🌐 Secure Browser
+
+```mermaid
+flowchart LR
+    A[Мессенджер / SMS / соцсеть] --> B[SafeGuard Security Gate]
+    B --> C{Risk Engine}
+    C --> D[Secure Browser]
+    D --> E[🌍 Сайт]
+```
+
+Перед каждым переходом браузер проверяет URL и повторно анализирует перенаправления. Он также контролирует опасные URI-схемы, mixed content, cookies, трекеры, загрузки, разрешения сайтов и ошибки TLS.
+
+> [!NOTE]
+> SafeGuard не обходит механизмы безопасности Android и не перехватывает ссылки скрытно.
+
+### 📦 Проверка APK
+
+```mermaid
+flowchart LR
+    A[APK] --> B[SHA-256] --> C[Manifest] --> D[Permissions] --> E[Certificate]
+    E --> F[IOC] --> G[YARA] --> H[Heuristics] --> I{Risk Engine} --> J[📄 Отчёт]
+```
+
+Решение об установке всегда остаётся за пользователем и принимается через стандартные механизмы Android.
+
+### 🛡️ Local VPN и Privacy Shield
+
+```mermaid
+flowchart TB
+    A[Приложения Android] --> B[SafeGuard Local VPN]
+    B --> C[Анализ DNS / доменов / IP]
+    C --> D[Threat Database]
+    D --> E[Privacy Shield]
+    E --> F{Policy Engine}
+    F --> G[✅ ALLOW]
+    F --> H[⛔ BLOCK]
+```
+
+Журнал показывает только реальные события защиты, без искусственных счётчиков.
+
+### 🧠 Risk Engine
+
+```mermaid
+flowchart LR
+    S1[IOC] & S2[YARA] & S3[URL] & S4[Package] & S5[Network] & S6[Heuristics] --> T[Корреляция угроз]
+    T --> R{Risk Engine}
+    R --> L1[🟢 SAFE]
+    R --> L2[🟡 LOW]
+    R --> L3[🟠 MEDIUM]
+    R --> L4[🔴 HIGH]
+    R --> L5[🟣 CRITICAL]
+```
+
+Уровень риска складывается из нескольких сигналов: один слабый признак сам по себе не делает объект вредоносным.
+
+<details>
+<summary><b>🎭 Deepfake Scanner: подробнее</b></summary>
+
+<br>
+
+Локальный модуль анализирует поддерживаемые **фото, видео и аудио** на признаки AI-манипуляции:
+
+```text
+MEDIA → Preprocessing → Local Model → Artifact Analysis → Risk Evaluation → Result
+```
+
+Результат — это оценка риска, а не абсолютное доказательство подделки.
+
+</details>
+
+---
+
+## 📲 Установка
+
+1. Скачайте **[SafeGuard-AntiFish-Defense-1.0.0.apk](https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases/download/AntiFishing/SafeGuard-AntiFish-Defense-1.0.0.apk)**.
+2. Разрешите установку из этого источника, когда Android попросит.
+3. Откройте приложение и выдайте нужные разрешения. Для Local VPN Android покажет системный запрос.
+4. Посмотрите **[видео-руководство](https://www.youtube.com/watch?v=0CO3lauBwM4)**, чтобы быстро разобраться в модулях.
+
+---
+
+## 🔐 Конфиденциальность
+
+SafeGuard построен по принципу **Privacy by Design**: основные защитные функции по возможности работают на устройстве.
+
+| ❌ Не предназначен для сохранения | ℹ️ Сеть используется только для |
+|---|---|
+| Паролей и PIN-кодов | Обновления баз угроз |
+| CVV и данных карт | Онлайн-проверки репутации (если включена) |
+| OTP / SMS-кодов | |
+| Приватных сообщений и данных форм входа | |
+
+---
+
+## 🌍 Языки
+
+| 🇰🇿 Қазақша | 🇷🇺 Русский | 🇬🇧 English |
+|:---:|:---:|:---:|
+
+---
+
+## ❓ FAQ
+
+<details>
+<summary><b>Заменяет ли SafeGuard антивирус?</b></summary>
+<br>
+Нет. SafeGuard — дополнительный уровень защиты, он работает вместе со встроенными механизмами Android и Google Play Protect.
+</details>
+
+<details>
+<summary><b>Почему приложение просит включить VPN?</b></summary>
+<br>
+Local VPN работает только на устройстве и нужен, чтобы фильтровать DNS-запросы и опасные домены. Трафик не уходит на сторонний VPN-сервер.
+</details>
+
+<details>
+<summary><b>Нужен ли интернет?</b></summary>
+<br>
+Основные проверки выполняются локально. Интернет нужен для обновления баз и необязательной онлайн-проверки репутации.
+</details>
+
+---
+
+> [!WARNING]
+> Ни одно защитное решение не может гарантировать обнаружение **100% существующих и будущих угроз**. Сохраняйте бдительность.
+
+---
+
+## 👨‍💻 Разработчик
+
+<table>
+<tr>
+<td>
+
+**Куанышгали Ишимбаев**<br>
+📍 Уральск, Казахстан<br>
+📧 [kuanishgalii@gmail.com](mailto:kuanishgalii@gmail.com)<br>
+🐙 [@XuanCarlas](https://github.com/XuanCarlas)
+
+</td>
+</tr>
+</table>
+
+Если проект оказался полезен, поставьте ⭐: так о нём узнает больше людей.
+
 <div align="center">
 
-## 🛡️ SafeGuard AntiFish Defense 1.0.0
-### Проверяй. Думай. Будь в безопасности.
+<br>
 
-![Kazakhstan](https://img.shields.io/badge/Made%20in-Kazakhstan-00AFCA?style=for-the-badge)
+### 🛡️ Проверяй. Думай. Будь в безопасности.
+
+<sub>SafeGuard AntiFish Defense 1.0.0 · © 2026</sub>
 
 </div>
