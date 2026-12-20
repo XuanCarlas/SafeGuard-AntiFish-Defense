@@ -28,14 +28,7 @@
 
 <br>
 
-<table>
-<tr>
-<td align="center" width="25%"><h2>13</h2><sub>модулей защиты</sub></td>
-<td align="center" width="25%"><h2>5</h2><sub>уровней риска</sub></td>
-<td align="center" width="25%"><h2>3</h2><sub>языка интерфейса</sub></td>
-<td align="center" width="25%"><h2>On-device</h2><sub>основной анализ</sub></td>
-</tr>
-</table>
+<img src="docs/stats.svg" alt="13 модулей защиты · 5 уровней риска · 3 языка · анализ на устройстве" width="100%">
 
 </div>
 
