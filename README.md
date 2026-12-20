@@ -20,13 +20,16 @@
   <img src="https://img.shields.io/badge/▶_Видео--руководство-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="48" alt="Видео-руководство">
 </a>
 
-<sub>
+<br><br>
 
-[Возможности](#-возможности) · [Как это работает](#-как-это-работает) · [Установка](#-установка) · [Конфиденциальность](#-конфиденциальность) · [FAQ](#-faq) · [Контакты](#-разработчик)
+<a href="#-возможности"><img src="https://img.shields.io/badge/⚡_Возможности-0FB463?style=for-the-badge" alt="Возможности"></a>
+<a href="#-как-это-работает"><img src="https://img.shields.io/badge/🔍_Как_это_работает-0FB463?style=for-the-badge" alt="Как это работает"></a>
+<a href="#-установка"><img src="https://img.shields.io/badge/📲_Установка-0FB463?style=for-the-badge" alt="Установка"></a>
+<a href="#-конфиденциальность"><img src="https://img.shields.io/badge/🔐_Конфиденциальность-0FB463?style=for-the-badge" alt="Конфиденциальность"></a>
+<a href="#-faq"><img src="https://img.shields.io/badge/❓_FAQ-0FB463?style=for-the-badge" alt="FAQ"></a>
+<a href="#-разработчик"><img src="https://img.shields.io/badge/👨‍💻_Контакты-0FB463?style=for-the-badge" alt="Контакты"></a>
 
-</sub>
-
-<br>
+<br><br>
 
 <img src="docs/stats.svg?v=2" alt="13 модулей защиты · 5 уровней риска · 3 языка · анализ на устройстве" width="100%">
 
