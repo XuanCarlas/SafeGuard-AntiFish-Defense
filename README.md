@@ -10,7 +10,7 @@
 [![Privacy by Design](https://img.shields.io/badge/Privacy-by%20Design-00B8D4?style=for-the-badge&logo=letsencrypt&logoColor=white)](#-конфиденциальность)
 [![Made in Kazakhstan](https://img.shields.io/badge/Made%20in-Kazakhstan-00AFCA?style=for-the-badge)](#-разработчик)
 
-### Получил ссылку → проверь → оцени риск → только потом открывай.
+<a href="#-как-это-работает"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=3EE06A&center=true&vCenter=true&width=720&lines=%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D0%BB+%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83+%E2%86%92+%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C+%E2%86%92+%D0%BE%D1%82%D0%BA%D1%80%D0%BE%D0%B9;%F0%9F%9B%A1+%D0%90%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D1%88%D0%B8%D0%BD%D0%B3+%D0%BD%D0%B0+%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B5;%F0%9F%A7%AC+IOC+%C2%B7+YARA+%C2%B7+Heuristics+%C2%B7+Risk+Engine;%F0%9F%87%B0%F0%9F%87%BF+Made+in+Kazakhstan" alt="Получил ссылку → проверь → открой"></a>
 
 <a href="https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases/download/AntiFishing/SafeGuard-AntiFish-Defense-1.0.0.apk">
   <img src="https://img.shields.io/badge/⬇_Скачать_APK-1.0.0-00E676?style=for-the-badge&labelColor=0a3b24" height="48" alt="Скачать APK">
@@ -25,6 +25,17 @@
 [Возможности](#-возможности) · [Как это работает](#-как-это-работает) · [Установка](#-установка) · [Конфиденциальность](#-конфиденциальность) · [FAQ](#-faq) · [Контакты](#-разработчик)
 
 </sub>
+
+<br>
+
+<table>
+<tr>
+<td align="center" width="25%"><h2>13</h2><sub>модулей защиты</sub></td>
+<td align="center" width="25%"><h2>5</h2><sub>уровней риска</sub></td>
+<td align="center" width="25%"><h2>3</h2><sub>языка интерфейса</sub></td>
+<td align="center" width="25%"><h2>On-device</h2><sub>основной анализ</sub></td>
+</tr>
+</table>
 
 </div>
 
@@ -254,5 +265,7 @@ Local VPN работает только на устройстве и нужен,
 ### 🛡️ Проверяй. Думай. Будь в безопасности.
 
 <sub>SafeGuard AntiFish Defense 1.0.0 · © 2026</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0FB463,100:6BEA3C&height=120&section=footer" width="100%" alt="">
 
 </div>
