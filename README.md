@@ -1,16 +1,20 @@
 <div align="center">
 
+<a href="README.kk.md"><img src="https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%BF_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%88%D0%B0-9AA5A0?style=for-the-badge" alt="🇰🇿 Қазақша"></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0FB463?style=for-the-badge" alt="🇷🇺 Русский"></a>
+<a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-9AA5A0?style=for-the-badge" alt="🇬🇧 English"></a>
+
 <img src="docs/banner.svg?v=2" alt="SafeGuard AntiFish Defense" width="100%">
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-1.0.0-00C853?style=for-the-badge)](https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases)
+[![Версия](https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-1.0.0-00C853?style=for-the-badge)](https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases)
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#-установка)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](#)
-[![Privacy by Design](https://img.shields.io/badge/Privacy-by%20Design-00B8D4?style=for-the-badge&logo=letsencrypt&logoColor=white)](#-конфиденциальность)
-[![Made in Kazakhstan](https://img.shields.io/badge/Made%20in-Kazakhstan-00AFCA?style=for-the-badge)](#-разработчик)
+[![Privacy by Design](https://img.shields.io/badge/%D0%9F%D1%80%D0%B8%D0%B2%D0%B0%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D0%BE_%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E-00B8D4?style=for-the-badge&logo=letsencrypt&logoColor=white)](#-конфиденциальность)
+[![Сделано в Казахстане](https://img.shields.io/badge/%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D0%BD%D0%BE_%D0%B2-%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B5-00AFCA?style=for-the-badge)](#-разработчик)
 
-<a href="#-как-это-работает"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=3EE06A&center=true&vCenter=true&width=720&lines=%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D0%BB+%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83+%E2%86%92+%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C+%E2%86%92+%D0%BE%D1%82%D0%BA%D1%80%D0%BE%D0%B9;%F0%9F%9B%A1+%D0%90%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D1%88%D0%B8%D0%BD%D0%B3+%D0%BD%D0%B0+%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B5;%F0%9F%A7%AC+IOC+%C2%B7+YARA+%C2%B7+Heuristics+%C2%B7+Risk+Engine;%F0%9F%87%B0%F0%9F%87%BF+Made+in+Kazakhstan" alt="Получил ссылку → проверь → открой"></a>
+<a href="#-как-это-работает"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=3EE06A&center=true&vCenter=true&width=720&lines=%D0%9F%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D0%BB+%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D1%83+%E2%86%92+%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D1%8C+%E2%86%92+%D0%BE%D1%82%D0%BA%D1%80%D0%BE%D0%B9;%F0%9F%9B%A1+%D0%90%D0%BD%D1%82%D0%B8%D1%84%D0%B8%D1%88%D0%B8%D0%BD%D0%B3+%D0%BD%D0%B0+%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B5;%F0%9F%A7%AC+IOC+%C2%B7+YARA+%C2%B7+Heuristics+%C2%B7+Risk+Engine;%F0%9F%87%B0%F0%9F%87%BF+%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D0%BD%D0%BE+%D0%B2+%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B5" alt="Получил ссылку → проверь → открой"></a>
 
 <a href="https://github.com/XuanCarlas/SafeGuard-AntiFish-Defense/releases/download/AntiFishing/SafeGuard-AntiFish-Defense-1.0.0.apk">
   <img src="https://img.shields.io/badge/⬇_Скачать_APK-1.0.0-00E676?style=for-the-badge&labelColor=0a3b24" height="48" alt="Скачать APK">
@@ -26,7 +30,7 @@
 <a href="#-как-это-работает"><img src="https://img.shields.io/badge/🔍_Как_это_работает-0FB463?style=for-the-badge" alt="Как это работает"></a>
 <a href="#-установка"><img src="https://img.shields.io/badge/📲_Установка-0FB463?style=for-the-badge" alt="Установка"></a>
 <a href="#-конфиденциальность"><img src="https://img.shields.io/badge/🔐_Конфиденциальность-0FB463?style=for-the-badge" alt="Конфиденциальность"></a>
-<a href="#-faq"><img src="https://img.shields.io/badge/❓_FAQ-0FB463?style=for-the-badge" alt="FAQ"></a>
+<a href="#-частые-вопросы"><img src="https://img.shields.io/badge/❓_Частые_вопросы-0FB463?style=for-the-badge" alt="Частые вопросы"></a>
 <a href="#-разработчик"><img src="https://img.shields.io/badge/👨‍💻_Контакты-0FB463?style=for-the-badge" alt="Контакты"></a>
 
 <br><br>
@@ -76,7 +80,7 @@
 
 #### 🛰️ Сеть и приватность
 - 🛡️ **Local VPN**: сетевая фильтрация на устройстве
-- 👁️ **Privacy Shield**: блокировка рекламных и tracking-доменов
+- 👁️ **Privacy Shield**: блокировка рекламных и следящих доменов
 - 🚫 **Network Quarantine**: ограничение сети для отдельных приложений
 
 #### 🧠 Аналитика угроз
@@ -119,7 +123,7 @@ flowchart LR
     D --> E[🌍 Сайт]
 ```
 
-Перед каждым переходом браузер проверяет URL и повторно анализирует перенаправления. Он также контролирует опасные URI-схемы, mixed content, cookies, трекеры, загрузки, разрешения сайтов и ошибки TLS.
+Перед каждым переходом браузер проверяет URL и повторно анализирует перенаправления. Он также контролирует опасные URI-схемы, смешанное содержимое, cookies, трекеры, загрузки, разрешения сайтов и ошибки TLS.
 
 > [!NOTE]
 > SafeGuard не обходит механизмы безопасности Android и не перехватывает ссылки скрытно.
@@ -198,19 +202,19 @@ SafeGuard построен по принципу **Privacy by Design**: осно
 |---|---|
 | Паролей и PIN-кодов | Обновления баз угроз |
 | CVV и данных карт | Онлайн-проверки репутации (если включена) |
-| OTP / SMS-кодов | |
-| Приватных сообщений и данных форм входа | |
+| OTP / SMS-кодов |  |
+| Приватных сообщений и данных форм входа |  |
 
 ---
 
 ## 🌍 Языки
 
-| 🇰🇿 Қазақша | 🇷🇺 Русский | 🇬🇧 English |
+| [🇰🇿 Қазақша](README.kk.md) | [🇷🇺 Русский](README.md) | [🇬🇧 English](README.en.md) |
 |:---:|:---:|:---:|
 
 ---
 
-## ❓ FAQ
+## ❓ Частые вопросы
 
 <details>
 <summary><b>Заменяет ли SafeGuard антивирус?</b></summary>
@@ -236,6 +240,8 @@ Local VPN работает только на устройстве и нужен,
 > Ни одно защитное решение не может гарантировать обнаружение **100% существующих и будущих угроз**. Сохраняйте бдительность.
 
 ---
+
+<a id="-разработчик"></a>
 
 ## 👨‍💻 Разработчик
 
