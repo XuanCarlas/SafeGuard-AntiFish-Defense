@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="README.kk.md"><img src="https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%BF_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%88%D0%B0-9AA5A0?style=for-the-badge" alt="🇰🇿 Қазақша"></a>
-<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0FB463?style=for-the-badge" alt="🇷🇺 Русский"></a>
+<a href="README.kk.md"><img src="https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%BF_%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%88%D0%B0-9AA5A0?style=for-the-badge" alt="Қазақша"></a>
+<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0FB463?style=for-the-badge" alt="Русский"></a>
 <a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_English-9AA5A0?style=for-the-badge" alt="🇬🇧 English"></a>
 
 <img src="docs/banner.svg?v=2" alt="SafeGuard AntiFish Defense" width="100%">
